@@ -1,0 +1,43 @@
+.input-group {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.input-field {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.input-field:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--ring);
+}
+
+.textarea-field {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.input-error {
+  border-color: var(--pending);
+}
+
+.error-message {
+  font-size: 0.75rem;
+  color: var(--pending);
+  margin-top: 0.25rem;
+}
